@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.0.2](https://github.com/roadrunner-server/config/compare/v6.0.1...v6.0.2) (2026-12-23)
+
+
+### Miscellaneous Chores
+
+* **release:** prepare v6.0.2 release ([b41e4ac](https://github.com/roadrunner-server/config/commit/b41e4aca9258f8770a07f52953e87364fdab1b4e))
+
 ## [6.0.1](https://github.com/roadrunner-server/config/compare/v6.0.0...v6.0.1) (2026-11-27)
 
 ### 🐛 Bug Fixes
