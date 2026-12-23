@@ -1,5 +1,11 @@
 # Changelog
 
+## 6.0.2 (2026-12-23)
+
+### 🎯 Core
+
+- 📦 **Dependencies**: Update `github.com/go-viper/mapstructure/v2` to `v2.6.0`, `github.com/spf13/afero` to `v1.16.1`, `github.com/spf13/cast` to `v1.11.0`, `golang.org/x/sys` to `v0.51.0`, `golang.org/x/text` to `v0.45.0`, and the Go toolchain to `go1.27.5`.
+
 ## [6.0.1](https://github.com/roadrunner-server/config/compare/v6.0.0...v6.0.1) (2026-11-27)
 
 ### 🐛 Bug Fixes
